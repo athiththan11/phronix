@@ -187,13 +187,13 @@ No third-party advertising or tracking SDKs, and no analytics SDKs other than Fi
 | Account data (email, UID, display name) | Account is deleted |
 | Card product selections | Account is deleted |
 | Saved offers | Account is deleted, or you remove them |
-| Subscription status (held by RevenueCat and by Apple or Google) | Per RevenueCat's and the store's retention practices; we ask RevenueCat to delete the record linked to your User ID when you delete your account **[CONFIRM: operational process — the app does not do this automatically today]** |
+| Subscription status (held by RevenueCat and by Apple or Google) | We delete the RevenueCat record linked to your User ID within 30 calendar days of your account deletion or your request; the store's own purchase records follow Apple's or Google's retention practices |
 | Location reference point (on your device only) | You turn nearby alerts off, or delete the app |
 | Analytics event data | Per Google's Firebase Analytics retention settings |
 
 ### 7.1 Account deletion
 
-You can delete your account from **Profile → Delete account** in the app, or by emailing us at [athiththan.kathir@gmail.com](mailto:athiththan.kathir@gmail.com). We will action your request promptly and will remove your account and all directly associated personal data — including email address, display name, Firebase UID, card product list, and saved offers — from our active database systems within **30 calendar days**. Full step-by-step instructions are on our [Account Deletion page]({{ '/delete-account.html' | relative_url }}).
+You can delete your account from **Profile → Delete account** in the app, or by emailing us at [athiththan.kathir@gmail.com](mailto:athiththan.kathir@gmail.com). We will action your request promptly and will remove your account and all directly associated personal data — including email address, display name, Firebase UID, card product list, and saved offers — from our active database systems, and your subscription record from RevenueCat, within **30 calendar days**. Full step-by-step instructions are on our [Account Deletion page]({{ '/delete-account.html' | relative_url }}).
 
 Encrypted system backups managed by Google Cloud may retain copies of deleted data for a further period before automated rotation removes them. This retention is governed by Google Cloud's backup practices and the data is inaccessible in production during this period. We have no mechanism to accelerate deletion from Google's infrastructure-level backups, but those backups are overwritten in the ordinary course of Google's operations.
 
@@ -314,7 +314,7 @@ We may update this Privacy Policy as the app evolves. When we make material chan
 - Update the **Last updated** date at the top of this page
 - Display a prominent **in-app notice** on the next launch after the change
 
-For changes that introduce new processing activities or materially alter your rights, we will additionally require you to review and accept the updated policy before continuing to use the app. **[CONFIRM: the app has no policy-acceptance screen today, so this promise cannot currently be kept. Either build one for the paywall release (a versioned flag plus a launch-time prompt) or soften this sentence — this release adds new processing, so it applies.]** For minor administrative updates (correcting typographical errors, updating contact details, clarifying existing practices without changing their effect), continued use of the app after the notice period constitutes acceptance. You may always delete your account if you do not accept a policy change.
+For changes that introduce new processing activities or materially alter your rights, we will additionally require you to review and accept the updated policy before continuing to use the app. For minor administrative updates (correcting typographical errors, updating contact details, clarifying existing practices without changing their effect), continued use of the app after the notice period constitutes acceptance. You may always delete your account if you do not accept a policy change.
 
 ---
 
