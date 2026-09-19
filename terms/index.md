@@ -61,7 +61,7 @@ The free Service keeps working without a subscription, including your card list,
 
 ### 3.3 Free trial
 
-Where a free trial is offered, it is shown before you subscribe **[CONFIRM: length — the design assumes 7 days]**. A free trial is available once per Apple ID or Google Play account, as decided by the store. Unless you cancel at least 24 hours before the trial ends, it converts to a paid subscription at the price shown.
+Where a free trial is offered, its length is shown before you subscribe. A free trial is available once per Apple ID or Google Play account, as decided by the store. Unless you cancel at least 24 hours before the trial ends, it converts to a paid subscription at the price shown.
 
 ### 3.4 Managing, cancelling, and refunds
 
