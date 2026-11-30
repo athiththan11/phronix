@@ -3,8 +3,8 @@ layout: bank-offers
 title: "Amana Card Offers Today"
 description: "Every active Amana card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Amana"
-updated: "2026-11-29"
-active_count: 109
+updated: "2026-11-30"
+active_count: 111
 offers:
   - merchant: "Skechers"
     title: "Up to 55% Off and added savings on selected items for Amana Debit Cards"
@@ -42,11 +42,11 @@ offers:
   - merchant: "Araliya Green Hills"
     title: "35% Off and Added savings on their standard Bill for Amana bank credit card holders"
     value: "35% OFF"
-  - merchant: "Stadium"
-    title: "Up to 30% Off and added savings on selected items for Amana Debit Cards"
-    value: "30% OFF"
   - merchant: "ILMY BRIDAL"
     title: "30% Off on the total bill for Amana Bank Debit Card Holders"
+    value: "30% OFF"
+  - merchant: "Stadium"
+    title: "Up to 30% Off and added savings on selected items for Amana Debit Cards"
     value: "30% OFF"
   - merchant: "Araliya beach resort-Unawatuna"
     title: "Araliya beach resort-Unawatuna offer"
