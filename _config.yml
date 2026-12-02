@@ -12,6 +12,20 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+# Jekyll's own default exclude list only covers underscore/dot files and a
+# few build-tool names (Gemfile, node_modules, etc.) — it does NOT cover
+# plain root-level files like a README. Without an explicit list here,
+# anything dropped into the repo root gets auto-published as a page; this is
+# how README.md ended up live and publicly served at /README.md (found
+# during a 2026-12-02 security review). When you add a new non-page file or
+# directory to the repo root (notes, drafts, internal docs, tooling output),
+# add it here too — do not assume it stays private by default. Anything
+# that IS meant to be a public page or a required root-level file (CNAME,
+# robots.txt, site-verification files, delete-account.md, open-data/) must
+# NOT be added here.
+exclude:
+  - README.md
+
 # jekyll-seo-tag's ImageDrop reads `page["image"]` per-page, not a bare
 # top-level site `image:` key — a bare key silently does nothing. This
 # `defaults` block is what actually applies it everywhere, via Jekyll's own
