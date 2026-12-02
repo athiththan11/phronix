@@ -21,7 +21,7 @@ permalink: /plus/
 <link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 <style>
   .wrap { max-width: 780px; margin: 0 auto; padding: 1.5rem 1.5rem 2rem; }
@@ -208,8 +208,14 @@ permalink: /plus/
       <div class="callout-media">
         <div class="showcase-card">
           <div class="showcase-frame">
-            <img class="shot-light" src="{{ '/assets/plus/nearby-alert-notification.png' | relative_url }}" alt="A real Phronix notification reading 'Nearby offer — You're near Keells — 10% Cashback' on the Android lock screen" width="1344" height="2992" loading="lazy">
-            <img class="shot-dark" src="{{ '/assets/plus/nearby-alert-notification-dark.png' | relative_url }}" alt="A real Phronix notification reading 'Nearby offer — You're near Keells — 10% Cashback' on the Android lock screen" width="1344" height="2992" loading="lazy">
+            <picture class="shot-light">
+              <source srcset="{{ '/assets/plus/nearby-alert-notification.webp' | relative_url }}" type="image/webp">
+              <img src="{{ '/assets/plus/nearby-alert-notification.png' | relative_url }}" alt="A real Phronix notification reading 'Nearby offer — You're near Keells — 10% Cashback' on the Android lock screen" width="1344" height="2992" loading="lazy">
+            </picture>
+            <picture class="shot-dark">
+              <source srcset="{{ '/assets/plus/nearby-alert-notification-dark.webp' | relative_url }}" type="image/webp">
+              <img src="{{ '/assets/plus/nearby-alert-notification-dark.png' | relative_url }}" alt="A real Phronix notification reading 'Nearby offer — You're near Keells — 10% Cashback' on the Android lock screen" width="1344" height="2992" loading="lazy">
+            </picture>
           </div>
         </div>
       </div>
@@ -225,8 +231,14 @@ permalink: /plus/
       <div class="callout-media">
         <div class="showcase-card">
           <div class="showcase-frame">
-            <img class="shot-light" src="{{ '/assets/plus/offers-near-me.png' | relative_url }}" alt="Phronix Offers near me screen listing nearby merchants with live offers, ranked by distance" width="1344" height="2992" loading="lazy">
-            <img class="shot-dark" src="{{ '/assets/plus/offers-near-me-dark.png' | relative_url }}" alt="Phronix Offers near me screen listing nearby merchants with live offers, ranked by distance" width="1344" height="2992" loading="lazy">
+            <picture class="shot-light">
+              <source srcset="{{ '/assets/plus/offers-near-me.webp' | relative_url }}" type="image/webp">
+              <img src="{{ '/assets/plus/offers-near-me.png' | relative_url }}" alt="Phronix Offers near me screen listing nearby merchants with live offers, ranked by distance" width="1344" height="2992" loading="lazy">
+            </picture>
+            <picture class="shot-dark">
+              <source srcset="{{ '/assets/plus/offers-near-me-dark.webp' | relative_url }}" type="image/webp">
+              <img src="{{ '/assets/plus/offers-near-me-dark.png' | relative_url }}" alt="Phronix Offers near me screen listing nearby merchants with live offers, ranked by distance" width="1344" height="2992" loading="lazy">
+            </picture>
           </div>
         </div>
       </div>
