@@ -3,8 +3,8 @@ layout: bank-offers
 title: "Amana Card Offers Today"
 description: "Every active Amana card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Amana"
-updated: "2026-12-02"
-active_count: 131
+updated: "2026-12-04"
+active_count: 129
 offers:
   - merchant: "Skechers"
     title: "Up to 55% Off and added savings on selected items for Amana Cards"
@@ -60,10 +60,10 @@ offers:
   - merchant: "Araliya Green City"
     title: "30% Off and Added savings on their standard Bill for Amana bank credit card holders"
     value: "30% OFF"
-  - merchant: "La.Perfumerie.lk"
-    title: "La.Perfumerie.lk offer"
-    value: "30% OFF"
   - merchant: "Sigiriya Jungles Resort & Spa"
     title: "Sigiriya Jungles Resort & Spa offer"
+    value: "30% OFF"
+  - merchant: "Stadium"
+    title: "Up to 30% Off and added savings on selected items for Amana Cards"
     value: "30% OFF"
 ---
