@@ -3,8 +3,8 @@ layout: bank-offers
 title: "Sampath Card Offers Today"
 description: "Every active Sampath card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Sampath"
-updated: "2026-12-07"
-active_count: 148
+updated: "2026-12-08"
+active_count: 169
 offers:
   - merchant: "Toyota Lanka"
     title: "For all Sampath Mastercard & Visa Credit Cards."
@@ -45,13 +45,13 @@ offers:
   - merchant: "Amaya Beach Pasikudah"
     title: "For all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers."
     value: "38% OFF"
+  - merchant: "Araliya Green City"
+    title: "For all Sampath Mastercard, Visa Credit Cards & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
+    value: "35% OFF"
   - merchant: "Sun Siyam Pasikudah"
     title: "For all Sampath Mastercard, Visa Credit/Debit Cards."
     value: "35% OFF"
   - merchant: "Sigiriya King's Resort By Araliya Home"
-    title: "For all Sampath Mastercard, Visa Credit Cards & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
-    value: "35% OFF"
-  - merchant: "Araliya Green City"
     title: "For all Sampath Mastercard, Visa Credit Cards & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
     value: "35% OFF"
   - merchant: "The Habitat by Asia Leisure"
