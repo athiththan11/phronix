@@ -1,0 +1,273 @@
+---
+layout: null
+title: Phronix Plus
+description: Phronix Plus watches in the background and tells you when you're near an offer, plus an on-demand nearby list — LKR 336/month or LKR 2,700/year, with a 14-day free trial.
+permalink: /plus/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('phronix-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{% seo %}
+<link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<style>
+  .wrap { max-width: 780px; margin: 0 auto; padding: 1.5rem 1.5rem 2rem; }
+
+  .plus-hero { text-align: center; padding: 1.5rem 0 3rem; }
+
+  .plus-hero .eyebrow { display: block; margin-bottom: 0.75rem; }
+
+  .plus-hero h1 {
+    font-size: clamp(2rem, 5.5vw, 2.85rem);
+    font-weight: normal;
+    color: var(--text);
+    line-height: 1.18;
+    text-wrap: balance;
+    max-width: 18ch;
+    margin: 0 auto 1.1rem;
+  }
+
+  .plus-hero p {
+    font-size: 1.0625rem;
+    color: var(--muted);
+    max-width: 46ch;
+    margin: 0 auto;
+    text-wrap: balance;
+  }
+
+  /* ── Showcase + callout — copied verbatim from the homepage (index.html)
+     so this page uses the exact same phone-mockup component, not a new
+     one. Both features get explanatory copy beside the screenshot, which
+     is what the homepage's .callout/.callout-reverse pattern (used by
+     "Beyond the obvious"/"Track what you save") is for — not the bare
+     .showcase-grid, which has no room for that copy. */
+  .showcase-card { text-align: center; max-width: 210px; margin: 0 auto; }
+
+  .showcase-frame {
+    position: relative;
+    border-radius: 1.75rem;
+    padding: 0.4rem;
+    background: #14141a;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 1.5rem 3rem -1.25rem rgba(11, 27, 74, 0.35);
+    margin-bottom: 1.25rem;
+  }
+
+  .showcase-frame::before {
+    content: "";
+    position: absolute;
+    top: 0.65rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2.1rem;
+    height: 0.25rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.35);
+    z-index: 2;
+  }
+
+  .showcase-frame { line-height: 0; }
+  .showcase-frame img { width: 100%; height: auto; border-radius: 1.15rem; display: block; }
+
+  .callout {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 2.75rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .callout-reverse { flex-direction: row-reverse; }
+
+  .callout-media { flex: 0 0 auto; }
+  .callout-copy { flex: 1 1 auto; text-align: left; }
+  .callout-copy .eyebrow { display: block; margin-bottom: 0.75rem; }
+  .callout-copy h2 {
+    font-size: clamp(1.35rem, 3.6vw, 1.65rem);
+    font-weight: normal;
+    color: var(--text);
+    line-height: 1.3;
+    text-wrap: balance;
+    margin-bottom: 0.75rem;
+  }
+  .callout-copy p { color: var(--muted); font-size: 1rem; line-height: 1.7; }
+  .callout-copy .trust-note {
+    font-size: 0.875rem;
+    color: var(--muted);
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 640px) {
+    .callout, .callout-reverse { flex-direction: column; text-align: center; padding: 2.25rem 1.5rem; }
+    .callout-copy { text-align: center; }
+    .callout-copy .trust-note { text-align: left; }
+  }
+
+  /* ── Pricing (same component as the homepage's Plus section) ── */
+  .plus-pricing {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  .plus-pricing .plus-tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.6rem;
+    margin-bottom: 1.25rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .plus-pricing .plus-tag { color: var(--accent); }
+  }
+  :root[data-theme="dark"] .plus-pricing .plus-tag { color: var(--accent); }
+  :root[data-theme="light"] .plus-pricing .plus-tag { color: var(--accent-ink); }
+
+  .plus-price-row {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+  }
+
+  .plus-price { text-align: center; }
+  .plus-price .amount { font-size: 1.75rem; font-weight: 600; color: var(--text); }
+  .plus-price .per { font-size: 0.9375rem; color: var(--muted); }
+  .plus-price .note { display: block; font-size: 0.8125rem; color: var(--muted); margin-top: 0.25rem; }
+  .plus-pricing .fine { font-size: 0.875rem; color: var(--muted); margin-top: 1.25rem; }
+
+  .plus-store-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .store-badge { display: inline-block; line-height: 0; transition: transform 0.15s ease; }
+  .store-badge:hover { transform: translateY(-1px); }
+  .store-badge img { height: 48px; width: auto; }
+
+  /* Apple's badge and both feature screenshots switch with the viewer's
+     theme via this mechanism. */
+  .shot-light { display: block; }
+  .shot-dark { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .shot-light { display: none; }
+    :root:not([data-theme="light"]) .shot-dark { display: block; }
+  }
+  :root[data-theme="dark"] .shot-light { display: none; }
+  :root[data-theme="dark"] .shot-dark { display: block; }
+  :root[data-theme="light"] .shot-light { display: block; }
+  :root[data-theme="light"] .shot-dark { display: none; }
+
+  footer { border-top: 1px solid var(--border); padding-top: 1.5rem; font-size: 0.75rem; color: var(--muted); text-align: center; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+{% include topbar.html %}
+<div class="wrap">
+
+  <section class="plus-hero">
+    <span class="eyebrow">Phronix Plus</span>
+    <h1 class="serif">Know before you get there.</h1>
+    <p>Two things on top of everything free in Phronix — for people who'd rather Phronix notice something for them than go looking for it themselves.</p>
+  </section>
+
+  <section class="section" style="border-top: none; padding-top: 0;">
+    <div class="callout">
+      <div class="callout-media">
+        <div class="showcase-card">
+          <div class="showcase-frame">
+            <img class="shot-light" src="{{ '/assets/plus/nearby-alert-notification.png' | relative_url }}" alt="A real Phronix notification reading 'Nearby offer — You're near Keells — 10% Cashback' on the Android lock screen" width="1344" height="2992" loading="lazy">
+            <img class="shot-dark" src="{{ '/assets/plus/nearby-alert-notification-dark.png' | relative_url }}" alt="A real Phronix notification reading 'Nearby offer — You're near Keells — 10% Cashback' on the Android lock screen" width="1344" height="2992" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="callout-copy">
+        <span class="eyebrow">In the background</span>
+        <h2 class="serif">Get told, before you even think to look.</h2>
+        <p>Turn on nearby alerts and Phronix watches in the background. Walk near a merchant with a live offer on one of your cards, and a notification finds you — you never have to open the app to catch it.</p>
+        <p class="trust-note">Your location is checked against merchant coordinates on your device and never leaves it — Phronix doesn't log where you've been or share it with anyone, same as it's never touched your card number.</p>
+      </div>
+    </div>
+
+    <div class="callout callout-reverse">
+      <div class="callout-media">
+        <div class="showcase-card">
+          <div class="showcase-frame">
+            <img class="shot-light" src="{{ '/assets/plus/offers-near-me.png' | relative_url }}" alt="Phronix Offers near me screen listing nearby merchants with live offers, ranked by distance" width="1344" height="2992" loading="lazy">
+            <img class="shot-dark" src="{{ '/assets/plus/offers-near-me-dark.png' | relative_url }}" alt="Phronix Offers near me screen listing nearby merchants with live offers, ranked by distance" width="1344" height="2992" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="callout-copy">
+        <span class="eyebrow">On demand</span>
+        <h2 class="serif">See every nearby offer, without typing a search.</h2>
+        <p>Open Offers near me and Phronix lists every merchant close to you with a live offer on your cards, ranked the same way every other recommendation is — by real saving.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="plus-pricing">
+    <span class="plus-tag">Coming soon</span>
+    <div class="plus-price-row">
+      <div class="plus-price">
+        <span class="amount">LKR 336</span>
+        <span class="per">/ month</span>
+      </div>
+      <div class="plus-price">
+        <span class="amount">LKR 2,700</span>
+        <span class="per">/ year</span>
+        <span class="note">&asymp; LKR 225/month &mdash; 33% less than paying monthly</span>
+      </div>
+    </div>
+    <p class="fine">Launching soon on the App Store and Play Store, with a 14-day free trial. Phronix never asks for a card number inside the app.</p>
+  </section>
+
+  <div class="plus-store-row">
+    <a class="store-badge" href="https://apps.apple.com/lk/app/phronix/id6794376731?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6794376731" target="_blank" rel="noopener">
+      <img class="shot-light" src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1786838400" alt="Download on the App Store" width="246" height="82">
+      <img class="shot-dark" src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us?releaseDate=1786838400" alt="Download on the App Store" width="246" height="82">
+    </a>
+    <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.athiththan11.phronix" target="_blank" rel="noopener">
+      <img src="{{ '/assets/badges/google-play-badge.svg' | relative_url }}" alt="Get it on Google Play" width="239" height="71">
+    </a>
+  </div>
+
+  <footer>
+    Phronix &nbsp;&middot;&nbsp; <a href="{{ '/' | relative_url }}">Home</a> &nbsp;&middot;&nbsp; <a href="{{ '/terms/' | relative_url }}">Terms</a>
+  </footer>
+</div>
+<script src="{{ '/assets/js/theme-toggle.js' | relative_url }}" defer></script>
+</body>
+</html>
