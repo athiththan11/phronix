@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Terms of Service
-effective_date: "[DRAFT — set on release]"
+effective_date: 19 September 2026
 updated_date: "[DRAFT — set on release]"
 version: "2.0"
 description: Phronix Terms of Service — the rules and conditions that govern your use of the Phronix app.
@@ -50,7 +50,7 @@ Phronix Plus currently includes:
 - Offers near me — offers on your cards at merchants close to you
 - Nearby offer alerts — a notification when you are near a merchant that has an offer on one of your cards
 
-The free Service keeps working without a subscription, including your card list, saved offers, recommendations, the savings total and per-card breakdown, and standard expiry reminders. **[CONFIRM: the exact free/paid split before publishing.]**
+The free Service keeps working without a subscription, including offer browsing and search, your card list, saved offers (there is no limit on how many you can save), recommendations, favourites and favourite-merchant alerts, the home-screen widget, the savings total and per-card breakdown, standard expiry reminders, and the weekly offers digest.
 
 ### 3.2 Subscription terms
 
