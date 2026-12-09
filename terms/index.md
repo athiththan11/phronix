@@ -2,8 +2,8 @@
 layout: default
 title: Terms of Service
 effective_date: 19 September 2026
-updated_date: 9 November 2026
-version: "1.3"
+updated_date: "[DRAFT — set on release]"
+version: "2.0"
 description: Phronix Terms of Service — the rules and conditions that govern your use of the Phronix app.
 ---
 
@@ -39,7 +39,37 @@ The Service allows you to:
 - Browse a catalogue of merchants and active bank offers
 - Receive a recommendation for which card to use at a given merchant based on available offer data
 
-Phronix is provided free of charge. We reserve the right to introduce optional paid features in the future; any such change will be communicated with advance notice.
+The core Service is free. Phronix also offers **Phronix Plus**, an optional paid subscription that adds features on top of the free Service (see Section 3.1). Any change to which features are free and which are part of Phronix Plus will be communicated in the App with advance notice.
+
+### 3.1 Phronix Plus
+
+Phronix Plus currently includes:
+
+- Savings trends and monthly reports, including breakdowns of your savings by month and by category
+- Custom timing for offer-expiry reminders
+- Offers near me — offers on your cards at merchants close to you
+- Nearby offer alerts — a notification when you are near a merchant that has an offer on one of your cards
+
+The free Service keeps working without a subscription, including offer browsing and search, your card list, saved offers (there is no limit on how many you can save), recommendations, favourites and favourite-merchant alerts, the home-screen widget, the savings total and per-card breakdown, standard expiry reminders, and the weekly offers digest.
+
+### 3.2 Subscription terms
+
+- Phronix Plus is sold as an auto-renewing subscription through the Apple App Store or Google Play, in the billing periods shown in the App. The price, billing period, and any free trial are shown before you confirm a purchase, and vary by country and currency.
+- Payment is charged to your Apple ID or Google Play account when you confirm the purchase. Apple or Google, not Phronix, processes payments and holds your billing details.
+- A subscription renews automatically for the same period at the then-current price unless you turn off auto-renewal at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the current period.
+- If the price changes, you will be notified as the store requires, and the new price applies only as the store's rules allow.
+
+### 3.3 Free trial
+
+Where a free trial is offered, its length is shown before you subscribe. A free trial is available once per Apple ID or Google Play account, as decided by the store. Unless you cancel at least 24 hours before the trial ends, it converts to a paid subscription at the price shown.
+
+### 3.4 Managing, cancelling, and refunds
+
+- Manage or cancel your subscription in your Apple ID settings (Settings → your name → Subscriptions) or in Google Play (Payments & subscriptions → Subscriptions). Cancelling takes effect at the end of the current billing period, and you keep Phronix Plus until then.
+- Refunds for purchases made through the stores are handled by Apple or Google under their policies; Phronix cannot issue them.
+- Deleting your Phronix account does not cancel your subscription. Cancel it first.
+- If your subscription ends, Phronix Plus features stop being available. The free Service and your data remain.
+- Use **Profile → Restore purchases** to restore a subscription on a new device.
 
 ---
 
@@ -121,6 +151,10 @@ Offer information in Phronix is sourced from publicly available bank and merchan
 
 Phronix is not affiliated with, endorsed by, sponsored by, or partnered with any bank, card network, or merchant listed in the App. All bank, card network, and merchant names and logos are the property of their respective owners. Their appearance in the App is solely for the purpose of identifying the relevant institutions and offers and does not imply ownership, affiliation, endorsement, or partnership.
 
+### 8.4 Location accuracy and alerts
+
+Offers near me and nearby offer alerts depend on your device's location and on a merchant location list built from OpenStreetMap data and refined by us. Merchant locations can be wrong or out of date, branches can move or close, and your device's location can be inaccurate. Nearby alerts are best-effort: your device's operating system, battery-saving modes, permissions, connectivity, and settings can delay or prevent them, and we do not guarantee that an alert will arrive whenever you are near a merchant. Do not rely on them, and always verify an offer with the bank or merchant as described in Section 8.2. Do not use your phone while driving.
+
 ---
 
 ## 9. Intellectual Property
@@ -156,6 +190,8 @@ Phronix uses the following Google Firebase services, all governed by [Google's T
 | Firebase Remote Config | App update prompts and feature switches |
 | Firebase Analytics | Usage statistics and product improvement |
 | Google Sign-In | Authentication via Google account |
+
+Phronix also uses **RevenueCat, Inc.** to verify and manage Phronix Plus subscriptions (see its [Privacy Policy](https://www.revenuecat.com/privacy)). Your purchases are processed by the **Apple App Store** or **Google Play** under their own terms, referred to in Section 1.
 
 Your personal data is stored and processed on Google's servers, primarily in the United States. This involves a cross-border transfer of personal data outside Sri Lanka. This transfer is conducted under appropriate safeguards — specifically, the Standard Contractual Clauses incorporated into Google's Data Processing Addendum. See our [Privacy Policy](https://phronix.lk/privacy/) for full details.
 
