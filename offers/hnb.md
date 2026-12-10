@@ -3,7 +3,7 @@ layout: bank-offers
 title: "HNB Card Offers Today"
 description: "Every active HNB card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "HNB"
-updated: "2026-12-09"
+updated: "2026-12-10"
 active_count: 1290
 offers:
   - merchant: "Toyota Lanka"
@@ -158,12 +158,12 @@ offers:
     card_type: "credit/debit"
     end_date: "2026-12-10"
     end_date_confirmed: 1
-  - merchant: "Royal Beach Hotel Hikkaduwa"
-    title: "Up to 40% off on BB, FB and HB basis at Royal Beach Hotel Hikkaduwa"
+  - merchant: "Fox Jaffna"
+    title: "Up to 40% off on Room only basis at Fox Jaffna"
     value: "40% OFF"
-    category: "travel"
+    category: "other"
     discount_percentage: 40.0
-    card_type: "credit"
+    card_type: "credit/debit"
     end_date: "2027-03-31"
     end_date_confirmed: 1
 ---

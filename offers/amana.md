@@ -3,8 +3,8 @@ layout: bank-offers
 title: "Amana Card Offers Today"
 description: "Every active Amana card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Amana"
-updated: "2026-12-09"
-active_count: 123
+updated: "2026-12-10"
+active_count: 125
 offers:
   - merchant: "Skechers"
     title: "Up to 55% Off and added savings on selected items for Amana Cards"
