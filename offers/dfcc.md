@@ -3,8 +3,8 @@ layout: bank-offers
 title: "DFCC Card Offers Today"
 description: "Every active DFCC card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "DFCC"
-updated: "2026-12-10"
-active_count: 443
+updated: "2026-12-11"
+active_count: 440
 offers:
   - merchant: "Big deals"
     title: "Up to 67% Savings on selected products at www.bigdeals.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
@@ -94,14 +94,6 @@ offers:
     card_type: "credit"
     end_date: "2027-12-31"
     end_date_confirmed: 1
-  - merchant: "Hunas Falls Kandy"
-    title: "Up to 45% Savings on double & triple room bookings on half board & full board basis stays at Hunas Falls - Kandy. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
-    value: "45% OFF"
-    category: "travel"
-    discount_percentage: 45.0
-    card_type: "credit"
-    end_date: "2026-12-10"
-    end_date_confirmed: 1
   - merchant: "Jungle Beach Trincomalee"
     title: "45% Savings on double & triple rooms bookings on half board & full board basis stays at Jungle Beach - Trincomalee. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
     value: "45% OFF"
@@ -163,6 +155,14 @@ offers:
     value: "40% OFF"
     category: "travel"
     discount_percentage: 40.0
+    card_type: "credit"
+    end_date: "2026-12-19"
+    end_date_confirmed: 1
+  - merchant: "Wattura Resort Spa"
+    title: "35% Savings on double & triple room bookings on half board & full board basis stays at Wattura Resorts & Spa. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "35% OFF"
+    category: "travel"
+    discount_percentage: 35.0
     card_type: "credit"
     end_date: "2026-12-19"
     end_date_confirmed: 1
