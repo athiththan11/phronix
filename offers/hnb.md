@@ -3,8 +3,8 @@ layout: bank-offers
 title: "HNB Card Offers Today"
 description: "Every active HNB card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "HNB"
-updated: "2026-12-11"
-active_count: 1282
+updated: "2026-12-12"
+active_count: 1267
 offers:
   - merchant: "Tudo.LK"
     title: "Up to 70% off on sitewide + Extra 12% off on the total bill at Tudo.LK"
@@ -54,13 +54,13 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "SK Suppliers (Pvt) Ltd – Lionco"
-    title: "50% off on Selected items at Lionco"
+  - merchant: "Dilshan Drapers"
+    title: "Up to 50% off on selected blinds, curtain & furniture fabrics at Dilshan Drapers"
     value: "50% OFF"
     category: "other"
     discount_percentage: 50.0
     card_type: "debit"
-    end_date: "2026-12-31"
+    end_date: "2026-12-23"
     end_date_confirmed: 1
   - merchant: "Makeen Books (Pvt) Ltd"
     title: "Up to 50% off on selected items at Makeen Books"
@@ -86,22 +86,6 @@ offers:
     card_type: "credit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Harmony Haven Udawalawa"
-    title: "50% off on BB, HB & FB basis at Harmony Haven Udawalawa"
-    value: "50% OFF"
-    category: "travel"
-    discount_percentage: 50.0
-    card_type: "credit/debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "Melheim Resorts"
-    title: "Up to 50% off on BB ,FB & HB basis at Melheim Resorts"
-    value: "50% OFF"
-    category: "travel"
-    discount_percentage: 50.0
-    card_type: "credit"
-    end_date: "2026-12-15"
-    end_date_confirmed: 1
   - merchant: "U & H Wheel Service (Pvt) Ltd"
     title: "Up to 50% off on selected items and services at U & H Wheel Service"
     value: "50% OFF"
@@ -118,14 +102,6 @@ offers:
     card_type: "credit"
     end_date: "2026-12-13"
     end_date_confirmed: 1
-  - merchant: "Premadasa & Co. (Jewellers) NEW"
-    title: "Up to 50% off on Jewellery items on display at Premadasa & Co. (Jewellers)"
-    value: "50% OFF"
-    category: "shopping"
-    discount_percentage: 50.0
-    card_type: "debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
   - merchant: "Wimaladharma & Sons"
     title: "Up to 50% off on selected Watches at Wimaladharma & Sons"
     value: "50% OFF"
@@ -134,13 +110,21 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Dilshan Drapers"
-    title: "Up to 50% off on selected blinds, curtain & furniture fabrics at Dilshan Drapers"
+  - merchant: "Premadasa & Co. (Jewellers) NEW"
+    title: "Up to 50% off on Jewellery items on display at Premadasa & Co. (Jewellers)"
+    value: "50% OFF"
+    category: "shopping"
+    discount_percentage: 50.0
+    card_type: "debit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "SK Suppliers (Pvt) Ltd – Lionco"
+    title: "50% off on Selected items at Lionco"
     value: "50% OFF"
     category: "other"
     discount_percentage: 50.0
     card_type: "debit"
-    end_date: "2026-12-23"
+    end_date: "2026-12-31"
     end_date_confirmed: 1
   - merchant: "SK Suppliers (Pvt) Ltd – Lionco"
     title: "50% off on Selected items at  Lionco"
@@ -150,13 +134,21 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Hunter & Company PLC"
-    title: "Up to 40% off on selected products at Hunters & Company"
-    value: "40% OFF"
-    category: "other"
-    discount_percentage: 40.0
-    card_type: "debit"
+  - merchant: "Harmony Haven Udawalawa"
+    title: "50% off on BB, HB & FB basis at Harmony Haven Udawalawa"
+    value: "50% OFF"
+    category: "travel"
+    discount_percentage: 50.0
+    card_type: "credit/debit"
     end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "Melheim Resorts"
+    title: "Up to 50% off on BB ,FB & HB basis at Melheim Resorts"
+    value: "50% OFF"
+    category: "travel"
+    discount_percentage: 50.0
+    card_type: "credit"
+    end_date: "2026-12-15"
     end_date_confirmed: 1
   - merchant: "Amaara Forest Hotel - Sigiriya"
     title: "Up to 40% off on HB & FB basis at Amaara Forest, Sigiriya"
@@ -165,5 +157,13 @@ offers:
     discount_percentage: 40.0
     card_type: "credit/debit"
     end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "Inidi Leisure"
+    title: "40% off on FB basis at Inidi Leisure, Wadduwa"
+    value: "40% OFF"
+    category: "travel"
+    discount_percentage: 40.0
+    card_type: "credit/debit"
+    end_date: "2026-12-15"
     end_date_confirmed: 1
 ---
