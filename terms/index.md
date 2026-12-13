@@ -2,7 +2,7 @@
 layout: default
 title: Terms of Service
 effective_date: 19 September 2026
-updated_date: "[DRAFT — set on release]"
+updated_date: "13 December 2026"
 version: "2.0"
 description: Phronix Terms of Service — the rules and conditions that govern your use of the Phronix app.
 ---
