@@ -1,0 +1,30 @@
+# Phronix
+
+> Phronix tells you which of your cards gives the biggest saving at any Sri Lankan merchant, before you tap or swipe. It's a free mobile app for Android and iOS; this site is its companion marketing and data-publishing surface, not the app itself.
+
+Phronix is not a general card-offers directory. A user adds the card products they own, and the app matches them against live offers scraped from Sri Lankan banks, ranked by actual rupee saving on a given bill — not just an advertised percentage. The app never collects card numbers, CVVs, PINs, or expiry dates; only the card product name (e.g. "Commercial Bank Visa Signature Credit Card"). Phronix Plus is an optional paid subscription layered on top of the free app, adding background nearby-offer alerts and savings-by-month/category reports — it does not gate any core offer-matching functionality.
+
+## Core pages
+
+- [Home](https://phronix.lk/): what Phronix does, feature overview, download links for Android and iOS.
+- [Live Card Offers by Bank](https://phronix.lk/offers/): every active Sri Lankan bank card offer, organised by bank and ranked by saving, refreshed automatically — a snapshot of the same live data the app itself uses.
+
+## Bank offer pages
+
+Each page lists that bank's current active offers only; expired offers are removed automatically, not archived here.
+
+- [Amana Bank Card Offers](https://phronix.lk/offers/amana.html)
+- [DFCC Bank Card Offers](https://phronix.lk/offers/dfcc.html)
+- [HNB Card Offers](https://phronix.lk/offers/hnb.html)
+- [Sampath Bank Card Offers](https://phronix.lk/offers/sampath.html)
+- [Seylan Bank Card Offers](https://phronix.lk/offers/seylan.html)
+
+## Policies
+
+- [Privacy Policy](https://phronix.lk/privacy/): what data Phronix collects, from both the app and this site, and how it is used and retained.
+- [Terms of Service](https://phronix.lk/terms/): the rules governing use of the app, including the Phronix Plus subscription (pricing, trial, renewal, cancellation).
+
+## Optional
+
+- [Open Data](https://phronix.lk/open-data/): the merchant branch-location dataset Phronix uses to work out which offers are nearby, published under the Open Database Licence (ODbL) because it derives from OpenStreetMap.
+- [Delete Account](https://phronix.lk/delete-account.html): how to request deletion of a Phronix account and its data without using the app.
