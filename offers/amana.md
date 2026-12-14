@@ -3,17 +3,9 @@ layout: bank-offers
 title: "Amana Card Offers Today"
 description: "Every active Amana card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Amana"
-updated: "2026-12-12"
-active_count: 120
+updated: "2026-12-14"
+active_count: 118
 offers:
-  - merchant: "Titan"
-    title: "Titan offer"
-    value: "55% OFF"
-    category: "other"
-    discount_percentage: 55.0
-    card_type: "debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
   - merchant: "Skechers"
     title: "Up to 55% Off and added savings on selected items for Amana Cards"
     value: "55% OFF"
@@ -54,6 +46,14 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
+  - merchant: "Titan"
+    title: "Titan offer"
+    value: "55% OFF"
+    category: "other"
+    discount_percentage: 55.0
+    card_type: "debit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
   - merchant: "Dr Mobile"
     title: "50% off for Amana Bank Debit card Holders"
     value: "50% OFF"
@@ -70,14 +70,6 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Amaya Beach Pasikudah"
-    title: "Up to 38% use the promo code via https://www.amayaresorts.com/amayabeach/ AMAYA26"
-    value: "38% OFF"
-    category: "travel"
-    discount_percentage: 38.0
-    card_type: "debit"
-    end_date: "2027-01-31"
-    end_date_confirmed: 1
   - merchant: "Amaya Hills Kandy"
     title: "Amaya Hills Kandy offer"
     value: "38% OFF"
@@ -86,16 +78,16 @@ offers:
     card_type: "debit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "Sudu Araliya-Polonnaruwa"
-    title: "35% Off on the standard Bill for Amana cardholders"
-    value: "35% OFF"
-    category: "other"
-    discount_percentage: 35.0
+  - merchant: "Amaya Beach Pasikudah"
+    title: "Up to 38% use the promo code via https://www.amayaresorts.com/amayabeach/ AMAYA26"
+    value: "38% OFF"
+    category: "travel"
+    discount_percentage: 38.0
     card_type: "debit"
-    end_date: "2026-12-31"
+    end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "Sigiriya King's resort By Araliya"
-    title: "Sigiriya King's resort By Araliya offer"
+  - merchant: "The Royal Peak Resort"
+    title: "The Royal Peak Resort offer"
     value: "35% OFF"
     category: "travel"
     discount_percentage: 35.0
@@ -110,8 +102,8 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "The Royal Peak Resort"
-    title: "The Royal Peak Resort offer"
+  - merchant: "Sigiriya King's resort By Araliya"
+    title: "Sigiriya King's resort By Araliya offer"
     value: "35% OFF"
     category: "travel"
     discount_percentage: 35.0
@@ -126,6 +118,14 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
+  - merchant: "Sudu Araliya-Polonnaruwa"
+    title: "35% Off on the standard Bill for Amana cardholders"
+    value: "35% OFF"
+    category: "other"
+    discount_percentage: 35.0
+    card_type: "debit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
   - merchant: "Amaya Lake Dambulla"
     title: "Up to 32% use the promo code via https://www.amayaresorts.com/amayalake/ AMAYA26"
     value: "32% OFF"
@@ -134,13 +134,13 @@ offers:
     card_type: "debit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "Araliya beach resort-Unawatuna"
-    title: "Araliya beach resort-Unawatuna offer"
+  - merchant: "Sigiriya Jungles Resort & Spa"
+    title: "Sigiriya Jungles Resort & Spa offer"
     value: "30% OFF"
     category: "travel"
     discount_percentage: 30.0
     card_type: "debit"
-    end_date: "2026-12-31"
+    end_date: "2026-12-20"
     end_date_confirmed: 1
   - merchant: "La Perfumerie.lk"
     title: "30% off for Amana Bank Debit Card Holders"
@@ -150,14 +150,6 @@ offers:
     card_type: "debit"
     end_date: "2026-12-25"
     end_date_confirmed: 1
-  - merchant: "Araliya Red"
-    title: "35% Off and Added savings on their standard Bill for Amana bank credit card holders"
-    value: "30% OFF"
-    category: "other"
-    discount_percentage: 30.0
-    card_type: "debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
   - merchant: "Stadium"
     title: "Up to 30% Off and added savings on selected items for Amana Cards"
     value: "30% OFF"
@@ -165,5 +157,13 @@ offers:
     discount_percentage: 30.0
     card_type: "debit"
     end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "ILMY BRIDAL"
+    title: "30% Off on the total bill for Amana Bank Debit Card Holders"
+    value: "30% OFF"
+    category: "other"
+    discount_percentage: 30.0
+    card_type: "debit"
+    end_date: "2026-12-25"
     end_date_confirmed: 1
 ---
