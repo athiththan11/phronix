@@ -3,8 +3,8 @@ layout: bank-offers
 title: "DFCC Card Offers Today"
 description: "Every active DFCC card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "DFCC"
-updated: "2026-12-14"
-active_count: 415
+updated: "2026-12-15"
+active_count: 414
 offers:
   - merchant: "Big deals"
     title: "Up to 67% Savings on selected products at www.bigdeals.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
