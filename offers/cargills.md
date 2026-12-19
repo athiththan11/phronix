@@ -3,8 +3,8 @@ layout: bank-offers
 title: "Cargills Card Offers Today"
 description: "Every active Cargills card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Cargills"
-updated: "2026-12-18"
-active_count: 20
+updated: "2026-12-19"
+active_count: 18
 offers:
   - merchant: "Alankara Jewellery"
     title: "30% Savings on Alankara's diamond, gold and gemstone collections with Cargills Bank Mastercard Cards"
@@ -124,18 +124,6 @@ offers:
     category: "other"
     discount_percentage: 10.0
     end_date: "2026-12-22"
-    end_date_confirmed: 1
-  - merchant: "AYR Castle 1922, Padukka"
-    title: "Pay for the first night on Bed & Breakfast (BB) basis and receive the second night on Bed & Breakfast (BB) basis complimentary with Cargills Bank Mastercard Cards"
-    value: "Special offer"
-    category: "travel"
-    end_date: "2026-12-18"
-    end_date_confirmed: 1
-  - merchant: "The Lavender House, Pussellawa"
-    title: "Pay for the first night on BB basis and receive the second night on BB basis complimentary with Cargills Bank Mastercard Cards"
-    value: "Special offer"
-    category: "travel"
-    end_date: "2026-12-18"
     end_date_confirmed: 1
   - merchant: "Shangri-La Colombo and Shangri-La Hambantota"
     title: "Festive escape offers with Cargills Bank Mastercard Cards"

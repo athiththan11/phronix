@@ -3,8 +3,8 @@ layout: bank-offers
 title: "HNB Card Offers Today"
 description: "Every active HNB card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "HNB"
-updated: "2026-12-18"
-active_count: 1182
+updated: "2026-12-19"
+active_count: 1170
 offers:
   - merchant: "Tudo.LK"
     title: "Up to 70% off on sitewide + Extra 12% off on the total bill at Tudo.LK"
@@ -38,6 +38,14 @@ offers:
     card_type: "credit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
+  - merchant: "Browns & Company & BrowsDeals"
+    title: "Up to 60% off on Selected items at Browns & Company and www.brownsdeals.com"
+    value: "60% OFF"
+    category: "other"
+    discount_percentage: 60.0
+    card_type: "debit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
   - merchant: "Teleseen Marketing"
     title: "Up to 60% off on selected items at Teleseen"
     value: "60% OFF"
@@ -46,11 +54,11 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Browns & Company & BrowsDeals"
-    title: "Up to 60% off on Selected items at Browns & Company and www.brownsdeals.com"
-    value: "60% OFF"
+  - merchant: "Wimaladharma & Sons"
+    title: "Up to 50% off on selected Watches at Wimaladharma & Sons"
+    value: "50% OFF"
     category: "other"
-    discount_percentage: 60.0
+    discount_percentage: 50.0
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
@@ -62,6 +70,14 @@ offers:
     card_type: "credit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
+  - merchant: "U & H Wheel Service (Pvt) Ltd"
+    title: "Up to 50% off on selected items and services at U & H Wheel Service"
+    value: "50% OFF"
+    category: "other"
+    discount_percentage: 50.0
+    card_type: "debit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
   - merchant: "Taco Bell"
     title: "50% off on total bill above LKR 4,000 @ Taco Bell"
     value: "50% OFF"
@@ -70,26 +86,26 @@ offers:
     card_type: "credit"
     end_date: "2026-12-23"
     end_date_confirmed: 1
-  - merchant: "Harmony Haven Udawalawa"
-    title: "50% off on BB, HB & FB basis at Harmony Haven Udawalawa"
+  - merchant: "SK Suppliers (Pvt) Ltd – Lionco"
+    title: "50% off on Selected items at Lionco"
     value: "50% OFF"
-    category: "travel"
+    category: "other"
     discount_percentage: 50.0
-    card_type: "credit/debit"
+    card_type: "debit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "SK Suppliers (Pvt) Ltd – Lionco"
+    title: "50% off on Selected items at  Lionco"
+    value: "50% OFF"
+    category: "other"
+    discount_percentage: 50.0
+    card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
   - merchant: "Premadasa & Co. (Jewellers) NEW"
     title: "Up to 50% off on Jewellery items on display at Premadasa & Co. (Jewellers)"
     value: "50% OFF"
     category: "shopping"
-    discount_percentage: 50.0
-    card_type: "debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "Wimaladharma & Sons"
-    title: "Up to 50% off on selected Watches at Wimaladharma & Sons"
-    value: "50% OFF"
-    category: "other"
     discount_percentage: 50.0
     card_type: "debit"
     end_date: "2026-12-31"
@@ -102,37 +118,37 @@ offers:
     card_type: "debit"
     end_date: "2026-12-23"
     end_date_confirmed: 1
-  - merchant: "SK Suppliers (Pvt) Ltd – Lionco"
-    title: "50% off on Selected items at  Lionco"
+  - merchant: "Harmony Haven Udawalawa"
+    title: "50% off on BB, HB & FB basis at Harmony Haven Udawalawa"
     value: "50% OFF"
-    category: "other"
+    category: "travel"
     discount_percentage: 50.0
-    card_type: "debit"
+    card_type: "credit/debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "SK Suppliers (Pvt) Ltd – Lionco"
-    title: "50% off on Selected items at Lionco"
-    value: "50% OFF"
-    category: "other"
-    discount_percentage: 50.0
-    card_type: "debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "U & H Wheel Service (Pvt) Ltd"
-    title: "Up to 50% off on selected items and services at U & H Wheel Service"
-    value: "50% OFF"
-    category: "other"
-    discount_percentage: 50.0
-    card_type: "debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "Royal Beach Hotel Hikkaduwa"
-    title: "Up to 40% off on BB, FB and HB basis at Royal Beach Hotel Hikkaduwa"
+  - merchant: "Heritage villa del capitano"
+    title: "Up to 40% off on room only basis at Heritage villa del capitano Trincomalee"
     value: "40% OFF"
     category: "travel"
     discount_percentage: 40.0
-    card_type: "credit"
+    card_type: "credit/debit"
+    end_date: "2027-04-30"
+    end_date_confirmed: 1
+  - merchant: "Fox Jaffna"
+    title: "Up to 40% off on Room only basis at Fox Jaffna"
+    value: "40% OFF"
+    category: "other"
+    discount_percentage: 40.0
+    card_type: "credit/debit"
     end_date: "2027-03-31"
+    end_date_confirmed: 1
+  - merchant: "Hunter & Company PLC"
+    title: "Up to 40% off on selected products at Hunters & Company"
+    value: "40% OFF"
+    category: "other"
+    discount_percentage: 40.0
+    card_type: "debit"
+    end_date: "2026-12-31"
     end_date_confirmed: 1
   - merchant: "SUNGREEN RESORT & SPA"
     title: "Up to 40% off on BB, FB and HB basis at Sungreen Resort & Spa, Habarana"
@@ -142,28 +158,12 @@ offers:
     card_type: "credit/debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Amaara Sky Hotel, Kandy"
-    title: "Up to 40% off on HB & FB basis at Amaara Sky Hotel, Kandy"
+  - merchant: "Royal Beach Hotel Hikkaduwa"
+    title: "Up to 40% off on BB, FB and HB basis at Royal Beach Hotel Hikkaduwa"
     value: "40% OFF"
     category: "travel"
     discount_percentage: 40.0
-    card_type: "credit/debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "Amaara Forest Hotel - Sigiriya"
-    title: "Up to 40% off on HB & FB basis at Amaara Forest, Sigiriya"
-    value: "40% OFF"
-    category: "travel"
-    discount_percentage: 40.0
-    card_type: "credit/debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "Fox Kandy"
-    title: "Up to 40% off on Room only basis at Fox Kandy"
-    value: "40% OFF"
-    category: "other"
-    discount_percentage: 40.0
-    card_type: "credit/debit"
+    card_type: "credit"
     end_date: "2027-03-31"
     end_date_confirmed: 1
 ---
