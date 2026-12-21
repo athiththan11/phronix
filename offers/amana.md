@@ -3,8 +3,8 @@ layout: bank-offers
 title: "Amana Card Offers Today"
 description: "Every active Amana card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Amana"
-updated: "2026-12-20"
-active_count: 112
+updated: "2026-12-21"
+active_count: 104
 offers:
   - merchant: "Skechers"
     title: "Up to 55% Off and added savings on selected items for Amana Cards"
@@ -54,16 +54,16 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Dr Mobile"
-    title: "50% off for Amana Bank Debit card Holders"
+  - merchant: "DUDE"
+    title: "50% Off on the total bill for Amana Bank Debit Card Holders"
     value: "50% OFF"
     category: "other"
     discount_percentage: 50.0
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "DUDE"
-    title: "50% Off on the total bill for Amana Bank Debit Card Holders"
+  - merchant: "Dr Mobile"
+    title: "50% off for Amana Bank Debit card Holders"
     value: "50% OFF"
     category: "other"
     discount_percentage: 50.0
@@ -86,16 +86,16 @@ offers:
     card_type: "debit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "Araliya Green Hills"
-    title: "35% Off and Added savings on their standard Bill for Amana bank credit card holders"
+  - merchant: "ALDO"
+    title: "Up to 35% Off and added savings on selected items for Amana Cards"
     value: "35% OFF"
     category: "other"
     discount_percentage: 35.0
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "ALDO"
-    title: "Up to 35% Off and added savings on selected items for Amana Cards"
+  - merchant: "Araliya Green Hills"
+    title: "35% Off and Added savings on their standard Bill for Amana bank credit card holders"
     value: "35% OFF"
     category: "other"
     discount_percentage: 35.0
@@ -134,14 +134,6 @@ offers:
     card_type: "debit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "ILMY BRIDAL"
-    title: "30% Off on the total bill for Amana Bank Debit Card Holders"
-    value: "30% OFF"
-    category: "other"
-    discount_percentage: 30.0
-    card_type: "debit"
-    end_date: "2026-12-25"
-    end_date_confirmed: 1
   - merchant: "Stadium"
     title: "Up to 30% Off and added savings on selected items for Amana Cards"
     value: "30% OFF"
@@ -157,6 +149,14 @@ offers:
     discount_percentage: 30.0
     card_type: "debit"
     end_date: "2026-12-25"
+    end_date_confirmed: 1
+  - merchant: "Araliya Red"
+    title: "35% Off and Added savings on their standard Bill for Amana bank credit card holders"
+    value: "30% OFF"
+    category: "other"
+    discount_percentage: 30.0
+    card_type: "debit"
+    end_date: "2026-12-31"
     end_date_confirmed: 1
   - merchant: "Araliya Green City"
     title: "30% Off and Added savings on their standard Bill for Amana bank credit card holders"

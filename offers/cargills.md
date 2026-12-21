@@ -3,8 +3,8 @@ layout: bank-offers
 title: "Cargills Card Offers Today"
 description: "Every active Cargills card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Cargills"
-updated: "2026-12-20"
-active_count: 18
+updated: "2026-12-21"
+active_count: 15
 offers:
   - merchant: "Alankara Jewellery"
     title: "30% Savings on Alankara's diamond, gold and gemstone collections with Cargills Bank Mastercard Cards"
@@ -12,27 +12,6 @@ offers:
     category: "shopping"
     discount_percentage: 30.0
     end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "Aadya Tea Bungalows"
-    title: "30% Savings on your stay at Aadya Tea Bungalows with Cargills Bank Mastercard Cards"
-    value: "30% OFF"
-    category: "travel"
-    discount_percentage: 30.0
-    end_date: "2026-12-20"
-    end_date_confirmed: 1
-  - merchant: "Aavya Cove Villas"
-    title: "30% Savings at Aavya Cove Villas with Cargills Bank Mastercard Cards"
-    value: "30% OFF"
-    category: "travel"
-    discount_percentage: 30.0
-    end_date: "2026-12-20"
-    end_date_confirmed: 1
-  - merchant: "Aarunya Nature Resort"
-    title: "30% Savings at Aarunya Nature Resort, Kandy with Cargills Bank Mastercard Cards"
-    value: "30% OFF"
-    category: "travel"
-    discount_percentage: 30.0
-    end_date: "2026-12-20"
     end_date_confirmed: 1
   - merchant: "IMORICH"
     title: "20% Savings on IMORICH 1L ice cream tubs with Cargills Bank Mastercard Cards"
