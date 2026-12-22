@@ -3,8 +3,8 @@ layout: bank-offers
 title: "Sampath Card Offers Today"
 description: "Every active Sampath card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Sampath"
-updated: "2026-12-21"
-active_count: 131
+updated: "2026-12-22"
+active_count: 132
 offers:
   - merchant: "Toyota Lanka"
     title: "For all Sampath Mastercard & Visa Credit Cards."
@@ -99,6 +99,14 @@ offers:
     card_type: "credit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
+  - merchant: "Amaya Lake Dambulla"
+    title: "For all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers."
+    value: "32% OFF"
+    category: "travel"
+    discount_percentage: 32.0
+    card_type: "credit"
+    end_date: "2027-01-31"
+    end_date_confirmed: 1
   - merchant: "Glenross Living"
     title: "For all Sampath Mastercard, Visa Credit Cards & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
     value: "30% OFF"
@@ -122,13 +130,6 @@ offers:
     discount_percentage: 30.0
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Park Street Suites"
-    title: "For all Sampath Mastercard Credit and Debit Cards"
-    value: "30% OFF"
-    category: "other"
-    discount_percentage: 30.0
-    end_date: "2027-06-30"
-    end_date_confirmed: 1
   - merchant: "Ishq Luxury Villas"
     title: "For all Sampath Visa Infinite Credit Cardholders"
     value: "30% OFF"
@@ -137,13 +138,12 @@ offers:
     card_type: "credit"
     end_date: "2027-02-28"
     end_date_confirmed: 1
-  - merchant: "Street Burger"
-    title: "For all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers"
-    value: "25% OFF"
-    category: "dining"
-    discount_percentage: 25.0
-    card_type: "credit"
-    end_date: "2026-12-31"
+  - merchant: "Park Street Suites"
+    title: "For all Sampath Mastercard Credit and Debit Cards"
+    value: "30% OFF"
+    category: "other"
+    discount_percentage: 30.0
+    end_date: "2027-06-30"
     end_date_confirmed: 1
   - merchant: "SPAR Supermarket"
     title: "For all Sampath Mastercard and Visa Credit Cards."
