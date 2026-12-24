@@ -49,6 +49,7 @@ Phronix Plus currently includes:
 - Custom timing for offer-expiry reminders
 - Offers near me — offers on your cards at merchants close to you
 - Nearby offer alerts — a notification when you are near a merchant that has an offer on one of your cards
+- Offer calendar — a month and week view of active and expiring offers, with Sri Lankan public and bank holiday highlights
 
 The free Service keeps working without a subscription, including offer browsing and search, your card list, saved offers (there is no limit on how many you can save), recommendations, favourites and favourite-merchant alerts, the home-screen widget, the savings total and per-card breakdown, standard expiry reminders, and the weekly offers digest.
 
