@@ -3,8 +3,8 @@ layout: bank-offers
 title: "DFCC Card Offers Today"
 description: "Every active DFCC card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "DFCC"
-updated: "2026-12-28"
-active_count: 279
+updated: "2026-12-29"
+active_count: 271
 offers:
   - merchant: "Big deals"
     title: "Up to 67% Savings on selected products at www.bigdeals.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
@@ -86,6 +86,14 @@ offers:
     card_type: "credit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
+  - merchant: "Grab Transport"
+    title: "Get 30% off per ride for payment made by Visa card issued outside of Thailand."
+    value: "30% OFF"
+    category: "other"
+    discount_percentage: 30.0
+    card_type: "credit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
   - merchant: "Everland Resort"
     title: "30% Savings on Everland 1-Day Pass at Everland Resort. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
     value: "30% OFF"
@@ -110,21 +118,13 @@ offers:
     card_type: "credit"
     end_date: "2027-02-28"
     end_date_confirmed: 1
-  - merchant: "Grab Transport"
-    title: "Get 30% off per ride for payment made by Visa card issued outside of Thailand."
-    value: "30% OFF"
-    category: "other"
-    discount_percentage: 30.0
-    card_type: "credit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "Delifrance"
-    title: "25% Savings at Delifrance for bills above Rs. 2,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+  - merchant: "Hair Skin"
+    title: "25% Savings on Total Bill at Hairskiin Sri Lanka. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
     value: "25% OFF"
-    category: "dining"
+    category: "health"
     discount_percentage: 25.0
     card_type: "credit"
-    end_date: "2026-12-29"
+    end_date: "2026-12-31"
     end_date_confirmed: 1
   - merchant: "Baskin Robbins"
     title: "25% Savings at Baskin Robbins. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
@@ -134,8 +134,8 @@ offers:
     card_type: "credit"
     end_date: "2026-12-29"
     end_date_confirmed: 1
-  - merchant: "Popeyes"
-    title: "25% Savings at POPEYES. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+  - merchant: "Delifrance"
+    title: "25% Savings at Delifrance for bills above Rs. 2,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
     value: "25% OFF"
     category: "dining"
     discount_percentage: 25.0

@@ -3,8 +3,8 @@ layout: bank-offers
 title: "HNB Card Offers Today"
 description: "Every active HNB card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "HNB"
-updated: "2026-12-28"
-active_count: 960
+updated: "2026-12-29"
+active_count: 971
 offers:
   - merchant: "Toyota Lanka"
     title: "Up to 70% off on selected spare parts & services at Toyota Lanka"
@@ -15,19 +15,19 @@ offers:
     end_date: "2026-12-31"
     end_date_confirmed: 1
   - merchant: "kumarans clothing"
-    title: "Up to 65% at Kumarans Clothing"
-    value: "65% OFF"
-    category: "shopping"
-    discount_percentage: 65.0
-    card_type: "debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "kumarans clothing"
     title: "Up to 65% off at Kumarans Clothing"
     value: "65% OFF"
     category: "shopping"
     discount_percentage: 65.0
     card_type: "credit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "kumarans clothing"
+    title: "Up to 65% at Kumarans Clothing"
+    value: "65% OFF"
+    category: "shopping"
+    discount_percentage: 65.0
+    card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
   - merchant: "Browns & Company & BrowsDeals"
@@ -44,6 +44,14 @@ offers:
     category: "other"
     discount_percentage: 60.0
     card_type: "debit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "Harmony Haven Udawalawa"
+    title: "50% off on BB, HB & FB basis at Harmony Haven Udawalawa"
+    value: "50% OFF"
+    category: "travel"
+    discount_percentage: 50.0
+    card_type: "credit/debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
   - merchant: "U & H Wheel Service (Pvt) Ltd"
@@ -94,14 +102,6 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Harmony Haven Udawalawa"
-    title: "50% off on BB, HB & FB basis at Harmony Haven Udawalawa"
-    value: "50% OFF"
-    category: "travel"
-    discount_percentage: 50.0
-    card_type: "credit/debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
   - merchant: "Fox Kandy"
     title: "Up to 40% off on Room only basis at Fox Kandy"
     value: "40% OFF"
@@ -134,20 +134,20 @@ offers:
     card_type: "credit"
     end_date: "2027-03-31"
     end_date_confirmed: 1
-  - merchant: "SUNGREEN RESORT & SPA"
-    title: "Up to 40% off on BB, FB and HB basis at Sungreen Resort & Spa, Habarana"
-    value: "40% OFF"
-    category: "travel"
-    discount_percentage: 40.0
-    card_type: "credit/debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
   - merchant: "Hunter & Company PLC"
     title: "Up to 40% off on selected products at Hunters & Company"
     value: "40% OFF"
     category: "other"
     discount_percentage: 40.0
     card_type: "debit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "SUNGREEN RESORT & SPA"
+    title: "Up to 40% off on BB, FB and HB basis at Sungreen Resort & Spa, Habarana"
+    value: "40% OFF"
+    category: "travel"
+    discount_percentage: 40.0
+    card_type: "credit/debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
   - merchant: "Amaara Sky Hotel, Kandy"
