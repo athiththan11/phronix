@@ -3,8 +3,8 @@ layout: bank-offers
 title: "DFCC Card Offers Today"
 description: "Every active DFCC card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "DFCC"
-updated: "2026-12-29"
-active_count: 271
+updated: "2026-12-30"
+active_count: 256
 offers:
   - merchant: "Big deals"
     title: "Up to 67% Savings on selected products at www.bigdeals.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
@@ -46,6 +46,14 @@ offers:
     card_type: "credit"
     end_date: "2026-12-30"
     end_date_confirmed: 1
+  - merchant: "SWISS"
+    title: "Up to 35% Savings on stays & dining at Swiss Belhotel International - Taiwan. Offer valid on DFCC Visa Infinite Credit Cards and Standard Chartered Visa Infinite Credit Cards now serviced by DFCC Bank."
+    value: "35% OFF"
+    category: "other"
+    discount_percentage: 35.0
+    card_type: "credit"
+    end_date: "2027-06-30"
+    end_date_confirmed: 1
   - merchant: "PHOTO 2026 02 03 15 44 24"
     title: "35% Savings on double & triple room bookings on full board basis stays at Trio Lodge - Habarana. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
     value: "35% OFF"
@@ -70,24 +78,8 @@ offers:
     card_type: "credit"
     end_date: "2027-01-26"
     end_date_confirmed: 1
-  - merchant: "SWISS"
-    title: "Up to 35% Savings on stays & dining at Swiss Belhotel International - Taiwan. Offer valid on DFCC Visa Infinite Credit Cards and Standard Chartered Visa Infinite Credit Cards now serviced by DFCC Bank."
-    value: "35% OFF"
-    category: "other"
-    discount_percentage: 35.0
-    card_type: "credit"
-    end_date: "2027-06-30"
-    end_date_confirmed: 1
   - merchant: "Alaankara jewellery"
     title: "30% Savings on tag price at Alankara Jewellery with DFCC Mastercard Credit Card."
-    value: "30% OFF"
-    category: "other"
-    discount_percentage: 30.0
-    card_type: "credit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "Grab Transport"
-    title: "Get 30% off per ride for payment made by Visa card issued outside of Thailand."
     value: "30% OFF"
     category: "other"
     discount_percentage: 30.0
@@ -118,37 +110,21 @@ offers:
     card_type: "credit"
     end_date: "2027-02-28"
     end_date_confirmed: 1
-  - merchant: "Hair Skin"
-    title: "25% Savings on Total Bill at Hairskiin Sri Lanka. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
-    value: "25% OFF"
-    category: "health"
-    discount_percentage: 25.0
+  - merchant: "Grab Transport"
+    title: "Get 30% off per ride for payment made by Visa card issued outside of Thailand."
+    value: "30% OFF"
+    category: "other"
+    discount_percentage: 30.0
     card_type: "credit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Baskin Robbins"
-    title: "25% Savings at Baskin Robbins. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+  - merchant: "Hilton colombo"
+    title: "Up to 25% Savings at Hilton Colombo. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
     value: "25% OFF"
     category: "dining"
     discount_percentage: 25.0
     card_type: "credit"
-    end_date: "2026-12-29"
-    end_date_confirmed: 1
-  - merchant: "Delifrance"
-    title: "25% Savings at Delifrance for bills above Rs. 2,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
-    value: "25% OFF"
-    category: "dining"
-    discount_percentage: 25.0
-    card_type: "credit"
-    end_date: "2026-12-29"
-    end_date_confirmed: 1
-  - merchant: "Subway"
-    title: "25% Savings at Subway. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
-    value: "25% OFF"
-    category: "dining"
-    discount_percentage: 25.0
-    card_type: "credit"
-    end_date: "2026-12-29"
+    end_date: "2026-12-30"
     end_date_confirmed: 1
   - merchant: "Flamingo House"
     title: "25% Savings on Total Bill at The Love Bar Flamingo House. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
@@ -158,12 +134,36 @@ offers:
     card_type: "credit"
     end_date: "2027-02-28"
     end_date_confirmed: 1
-  - merchant: "Crystal Jade"
-    title: "25% Savings at Crystal Jade - One Galle Face Mall. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+  - merchant: "Amante"
+    title: "25% Savings for bills above Rs. 15,000/- at Amante. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
     value: "25% OFF"
-    category: "dining"
+    category: "shopping"
     discount_percentage: 25.0
     card_type: "credit"
-    end_date: "2026-12-29"
+    end_date: "2027-01-31"
+    end_date_confirmed: 1
+  - merchant: "Hair Skin"
+    title: "25% Savings on Total Bill at Hairskiin Sri Lanka. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "25% OFF"
+    category: "health"
+    discount_percentage: 25.0
+    card_type: "credit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "Hairskiin One Colombo 08"
+    title: "25% Savings on Total Bill for New Hair Replacements, Premium Hair & Beauty Treatments for bills above Rs. 50,000/- at Hairskiin ONE - Colombo 08. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "25% OFF"
+    category: "health"
+    discount_percentage: 25.0
+    card_type: "credit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "Luxasella By Hairskiin Colombo 03"
+    title: "25% Savings on Total Bill for treatments for bills above Rs. 25,000/- at Luxasella by Hairskiin - Colombo 03."
+    value: "25% OFF"
+    category: "health"
+    discount_percentage: 25.0
+    card_type: "credit"
+    end_date: "2026-12-31"
     end_date_confirmed: 1
 ---
