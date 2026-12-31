@@ -3,8 +3,8 @@ layout: bank-offers
 title: "Amana Card Offers Today"
 description: "Every active Amana card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Amana"
-updated: "2026-12-30"
-active_count: 98
+updated: "2026-12-31"
+active_count: 97
 offers:
   - merchant: "Skechers"
     title: "Up to 55% Off and added savings on selected items for Amana Cards"
@@ -54,16 +54,16 @@ offers:
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Dr Mobile"
-    title: "50% off for Amana Bank Debit card Holders"
+  - merchant: "DUDE"
+    title: "50% Off on the total bill for Amana Bank Debit Card Holders"
     value: "50% OFF"
     category: "other"
     discount_percentage: 50.0
     card_type: "debit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "DUDE"
-    title: "50% Off on the total bill for Amana Bank Debit Card Holders"
+  - merchant: "Dr Mobile"
+    title: "50% off for Amana Bank Debit card Holders"
     value: "50% OFF"
     category: "other"
     discount_percentage: 50.0
@@ -86,18 +86,18 @@ offers:
     card_type: "debit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "ALDO"
-    title: "Up to 35% Off and added savings on selected items for Amana Cards"
-    value: "35% OFF"
-    category: "other"
-    discount_percentage: 35.0
-    card_type: "debit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
   - merchant: "The Royal Peak Resort"
     title: "The Royal Peak Resort offer"
     value: "35% OFF"
     category: "travel"
+    discount_percentage: 35.0
+    card_type: "debit"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "ALDO"
+    title: "Up to 35% Off and added savings on selected items for Amana Cards"
+    value: "35% OFF"
+    category: "other"
     discount_percentage: 35.0
     card_type: "debit"
     end_date: "2026-12-31"

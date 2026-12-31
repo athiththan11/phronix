@@ -3,8 +3,8 @@ layout: bank-offers
 title: "DFCC Card Offers Today"
 description: "Every active DFCC card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "DFCC"
-updated: "2026-12-30"
-active_count: 256
+updated: "2026-12-31"
+active_count: 248
 offers:
   - merchant: "Big deals"
     title: "Up to 67% Savings on selected products at www.bigdeals.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
@@ -22,14 +22,6 @@ offers:
     card_type: "credit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Dragonpass"
-    title: "Enjoy 50% OFF airport Fast Track access at participating airports at DragonPass. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
-    value: "50% OFF"
-    category: "other"
-    discount_percentage: 50.0
-    card_type: "credit"
-    end_date: "2027-12-31"
-    end_date_confirmed: 1
   - merchant: "DragonPass"
     title: "50% Savings on Global Fast Track Access at participating airports at Dragonpass. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
     value: "50% OFF"
@@ -38,21 +30,37 @@ offers:
     card_type: "credit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "5thavenue"
-    title: "40% Savings on Steve Madden New York Shoes & Handbags at 5thavenue.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
-    value: "40% OFF"
-    category: "shopping"
-    discount_percentage: 40.0
-    card_type: "credit"
-    end_date: "2026-12-30"
-    end_date_confirmed: 1
-  - merchant: "SWISS"
-    title: "Up to 35% Savings on stays & dining at Swiss Belhotel International - Taiwan. Offer valid on DFCC Visa Infinite Credit Cards and Standard Chartered Visa Infinite Credit Cards now serviced by DFCC Bank."
-    value: "35% OFF"
+  - merchant: "Dragonpass"
+    title: "Enjoy 50% OFF airport Fast Track access at participating airports at DragonPass. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
+    value: "50% OFF"
     category: "other"
-    discount_percentage: 35.0
+    discount_percentage: 50.0
+    card_type: "credit"
+    end_date: "2027-12-31"
+    end_date_confirmed: 1
+  - merchant: "Jungle Beach Trincomalee"
+    title: "45% Savings on double & triple rooms bookings on half board & full board basis stays at Jungle Beach - Trincomalee. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "45% OFF"
+    category: "travel"
+    discount_percentage: 45.0
     card_type: "credit"
     end_date: "2027-06-30"
+    end_date_confirmed: 1
+  - merchant: "The Bay An Uga Experience Passikudah"
+    title: "45% Savings on double & triple rooms bookings on half board & full board basis stays at The Bay an Uga Experience - Passikudah. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "45% OFF"
+    category: "travel"
+    discount_percentage: 45.0
+    card_type: "credit"
+    end_date: "2027-06-30"
+    end_date_confirmed: 1
+  - merchant: "Umrah Travel"
+    title: "Enjoy up to 35% Savings on flights, hotels & dining at Umrah Travel. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "35% OFF"
+    category: "travel"
+    discount_percentage: 35.0
+    card_type: "credit"
+    end_date: "2027-01-26"
     end_date_confirmed: 1
   - merchant: "PHOTO 2026 02 03 15 44 24"
     title: "35% Savings on double & triple room bookings on full board basis stays at Trio Lodge - Habarana. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
@@ -70,13 +78,13 @@ offers:
     card_type: "credit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Umrah Travel"
-    title: "Enjoy up to 35% Savings on flights, hotels & dining at Umrah Travel. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+  - merchant: "SWISS"
+    title: "Up to 35% Savings on stays & dining at Swiss Belhotel International - Taiwan. Offer valid on DFCC Visa Infinite Credit Cards and Standard Chartered Visa Infinite Credit Cards now serviced by DFCC Bank."
     value: "35% OFF"
-    category: "travel"
+    category: "other"
     discount_percentage: 35.0
     card_type: "credit"
-    end_date: "2027-01-26"
+    end_date: "2027-06-30"
     end_date_confirmed: 1
   - merchant: "Alaankara jewellery"
     title: "30% Savings on tag price at Alankara Jewellery with DFCC Mastercard Credit Card."
@@ -118,13 +126,21 @@ offers:
     card_type: "credit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Hilton colombo"
-    title: "Up to 25% Savings at Hilton Colombo. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+  - merchant: "Envoy Mansion"
+    title: "25% Savings at Envoy Mansion for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
     value: "25% OFF"
-    category: "dining"
+    category: "shopping"
     discount_percentage: 25.0
     card_type: "credit"
-    end_date: "2026-12-30"
+    end_date: "2026-12-31"
+    end_date_confirmed: 1
+  - merchant: "Centara's Spa Cenvaree"
+    title: "Treat yourself to world-class spa treatments at Spa Cenvaree: Centara Hotel & Resorts' signature wellness brand. 25% discount on all treatments listed in Spa menu at Spa Cenvaree. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
+    value: "25% OFF"
+    category: "other"
+    discount_percentage: 25.0
+    card_type: "credit"
+    end_date: "2026-12-31"
     end_date_confirmed: 1
   - merchant: "Flamingo House"
     title: "25% Savings on Total Bill at The Love Bar Flamingo House. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
@@ -134,34 +150,18 @@ offers:
     card_type: "credit"
     end_date: "2027-02-28"
     end_date_confirmed: 1
-  - merchant: "Amante"
-    title: "25% Savings for bills above Rs. 15,000/- at Amante. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
+  - merchant: "Hameedia"
+    title: "25% Savings at Hameedia outlets for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
     value: "25% OFF"
     category: "shopping"
     discount_percentage: 25.0
     card_type: "credit"
-    end_date: "2027-01-31"
-    end_date_confirmed: 1
-  - merchant: "Hair Skin"
-    title: "25% Savings on Total Bill at Hairskiin Sri Lanka. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
-    value: "25% OFF"
-    category: "health"
-    discount_percentage: 25.0
-    card_type: "credit"
     end_date: "2026-12-31"
     end_date_confirmed: 1
-  - merchant: "Hairskiin One Colombo 08"
-    title: "25% Savings on Total Bill for New Hair Replacements, Premium Hair & Beauty Treatments for bills above Rs. 50,000/- at Hairskiin ONE - Colombo 08. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+  - merchant: "Signature"
+    title: "25% Savings at Signature outlets & signature.lk for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
     value: "25% OFF"
-    category: "health"
-    discount_percentage: 25.0
-    card_type: "credit"
-    end_date: "2026-12-31"
-    end_date_confirmed: 1
-  - merchant: "Luxasella By Hairskiin Colombo 03"
-    title: "25% Savings on Total Bill for treatments for bills above Rs. 25,000/- at Luxasella by Hairskiin - Colombo 03."
-    value: "25% OFF"
-    category: "health"
+    category: "shopping"
     discount_percentage: 25.0
     card_type: "credit"
     end_date: "2026-12-31"
