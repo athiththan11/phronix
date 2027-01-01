@@ -4,7 +4,7 @@ title: "DFCC Card Offers Today"
 description: "Every active DFCC card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "DFCC"
 updated: "2027-01-01"
-active_count: 59
+active_count: 61
 offers:
   - merchant: "Dragonpass"
     title: "Enjoy 50% OFF airport Fast Track access at participating airports at DragonPass. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
@@ -29,6 +29,22 @@ offers:
     discount_percentage: 45.0
     card_type: "credit"
     end_date: "2027-06-30"
+    end_date_confirmed: 1
+  - merchant: "Anantaya Resorts And Spa Chillaw"
+    title: "Up to 40% Savings at Anantaya Resorts & Spa, Chilaw on double & triple room bookings on half board & full board basis stays. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "40% OFF"
+    category: "travel"
+    discount_percentage: 40.0
+    card_type: "credit"
+    end_date: "2027-01-31"
+    end_date_confirmed: 1
+  - merchant: "Anantaya Pasikudah"
+    title: "Up to 40% Savings at Anantaya Resorts & Spa, Pasikudah on double & triple room bookings on half board & full board basis stays. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "40% OFF"
+    category: "travel"
+    discount_percentage: 40.0
+    card_type: "credit"
+    end_date: "2027-01-31"
     end_date_confirmed: 1
   - merchant: "SWISS"
     title: "Up to 35% Savings on stays & dining at Swiss Belhotel International - Taiwan. Offer valid on DFCC Visa Infinite Credit Cards and Standard Chartered Visa Infinite Credit Cards now serviced by DFCC Bank."
@@ -86,22 +102,6 @@ offers:
     card_type: "credit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "Bommu Rooftop   Kandy"
-    title: "20% Savings on Food & Soft Beverages at Bommu Rooftop, Radisson Hotel Kandy. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
-    value: "20% OFF"
-    category: "dining"
-    discount_percentage: 20.0
-    card_type: "credit"
-    end_date: "2027-01-31"
-    end_date_confirmed: 1
-  - merchant: "Arabian Vibes"
-    title: "20% Savings on Total Bill at Arabian Vibes. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
-    value: "20% OFF"
-    category: "dining"
-    discount_percentage: 20.0
-    card_type: "credit"
-    end_date: "2027-02-28"
-    end_date_confirmed: 1
   - merchant: "AM"
     title: "20% Savings on beverages at A & M Cupcake. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
     value: "20% OFF"
@@ -110,13 +110,13 @@ offers:
     card_type: "credit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "Cocktail Bar And Restaurant"
-    title: "Enjoy 20% Savings at at Shoulders Cocktail Bar & Restaurant for orders above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+  - merchant: "Celcius Bedding"
+    title: "20% Savings on the total bill above Rs.10,000/- at Celcius Bedding. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions"
     value: "20% OFF"
-    category: "dining"
+    category: "other"
     discount_percentage: 20.0
     card_type: "credit"
-    end_date: "2027-02-28"
+    end_date: "2027-01-31"
     end_date_confirmed: 1
   - merchant: "MenyaHanabi"
     title: "20% Savings on total bill at Menya Hanabi - Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
@@ -126,8 +126,8 @@ offers:
     card_type: "credit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "Fusion Radisson Blu Resort Galle"
-    title: "20% Savings on food and soft beverages at Fusion, Radisson Blu Resort Galle. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
+  - merchant: "OasisLounge"
+    title: "20% Savings on food and beverage at Oasis Lounge, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
     value: "20% OFF"
     category: "dining"
     discount_percentage: 20.0
@@ -150,13 +150,13 @@ offers:
     card_type: "credit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "The Secret Garden Ramada By Wyndham Colombo"
-    title: "20% Savings on food and beverage at The Secret Garden, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
+  - merchant: "Sky Suites Airport Lounge"
+    title: "Enjoy 20% OFF Sky Suite Airport Lounge access at Sky Suites Airport Lounge at KLIA & KLIA 2. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
     value: "20% OFF"
-    category: "dining"
+    category: "other"
     discount_percentage: 20.0
     card_type: "credit"
-    end_date: "2027-01-31"
+    end_date: "2027-03-30"
     end_date_confirmed: 1
   - merchant: "Stripes and Checks"
     title: "20% Savings on the total bill for a maximum discount of Rs. 5,000/- at Strips & Checks. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
