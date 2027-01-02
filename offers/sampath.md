@@ -3,8 +3,8 @@ layout: bank-offers
 title: "Sampath Card Offers Today"
 description: "Every active Sampath card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Sampath"
-updated: "2027-01-01"
-active_count: 37
+updated: "2027-01-02"
+active_count: 36
 offers:
   - merchant: "Jungle Beach an Uga Experience"
     title: "For all Sampath Mastercard, Visa Credit Cards & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
@@ -30,14 +30,6 @@ offers:
     card_type: "credit"
     end_date: "2027-03-31"
     end_date_confirmed: 1
-  - merchant: "Amaya Beach Pasikudah"
-    title: "For all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers."
-    value: "38% OFF"
-    category: "travel"
-    discount_percentage: 38.0
-    card_type: "credit"
-    end_date: "2027-01-31"
-    end_date_confirmed: 1
   - merchant: "Amaya Hills Kandy"
     title: "For all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers."
     value: "38% OFF"
@@ -46,13 +38,13 @@ offers:
     card_type: "credit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "Hotel Sudu Araliya"
-    title: "For all Sampath Mastercard, Visa Credit Cards & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
-    value: "35% OFF"
+  - merchant: "Amaya Beach Pasikudah"
+    title: "For all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers."
+    value: "38% OFF"
     category: "travel"
-    discount_percentage: 35.0
+    discount_percentage: 38.0
     card_type: "credit"
-    end_date: "2027-03-31"
+    end_date: "2027-01-31"
     end_date_confirmed: 1
   - merchant: "Sigiriya King's Resort By Araliya Home"
     title: "For all Sampath Mastercard, Visa Credit Cards & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
@@ -62,6 +54,13 @@ offers:
     card_type: "credit"
     end_date: "2027-03-31"
     end_date_confirmed: 1
+  - merchant: "Sun Siyam Pasikudah"
+    title: "For all Sampath Mastercard, Visa Credit/Debit Cards."
+    value: "35% OFF"
+    category: "travel"
+    discount_percentage: 35.0
+    end_date: "2027-01-31"
+    end_date_confirmed: 1
   - merchant: "Oak Ray Hotels & Resorts"
     title: "For all Sampath Mastercard, Visa Credit Cards & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
     value: "35% OFF"
@@ -70,12 +69,13 @@ offers:
     card_type: "credit"
     end_date: "2027-04-30"
     end_date_confirmed: 1
-  - merchant: "Sun Siyam Pasikudah"
-    title: "For all Sampath Mastercard, Visa Credit/Debit Cards."
+  - merchant: "Hotel Sudu Araliya"
+    title: "For all Sampath Mastercard, Visa Credit Cards & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
     value: "35% OFF"
     category: "travel"
     discount_percentage: 35.0
-    end_date: "2027-01-31"
+    card_type: "credit"
+    end_date: "2027-03-31"
     end_date_confirmed: 1
   - merchant: "Amaya Lake Dambulla"
     title: "For all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers."
@@ -156,12 +156,12 @@ offers:
     card_type: "credit"
     end_date: "2027-03-31"
     end_date_confirmed: 1
-  - merchant: "Oceanfront Condos"
-    title: "For all Sampath Mastercard, Visa Credit & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
+  - merchant: "Water Garden"
+    title: "For all Sampath Mastercard, Visa Credit Cards & Sampath Bank American Express® Platinum Ultramiles Credit Cards."
     value: "20% OFF"
     category: "travel"
     discount_percentage: 20.0
     card_type: "credit"
-    end_date: "2027-03-31"
+    end_date: "2027-01-31"
     end_date_confirmed: 1
 ---

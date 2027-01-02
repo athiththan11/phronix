@@ -3,7 +3,7 @@ layout: bank-offers
 title: "Amana Card Offers Today"
 description: "Every active Amana card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "Amana"
-updated: "2027-01-01"
+updated: "2027-01-02"
 active_count: 15
 offers:
   - merchant: "Amaya Hills Kandy"

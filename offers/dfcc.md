@@ -3,8 +3,8 @@ layout: bank-offers
 title: "DFCC Card Offers Today"
 description: "Every active DFCC card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "DFCC"
-updated: "2027-01-01"
-active_count: 61
+updated: "2027-01-02"
+active_count: 67
 offers:
   - merchant: "Dragonpass"
     title: "Enjoy 50% OFF airport Fast Track access at participating airports at DragonPass. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
@@ -46,6 +46,30 @@ offers:
     card_type: "credit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
+  - merchant: "Sigiriya King's Resort By Araliya"
+    title: "35% Savings on double & triple room bookings on half board & full board basis stays at Sigiriya King's resort By Araliya. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "35% OFF"
+    category: "travel"
+    discount_percentage: 35.0
+    card_type: "credit"
+    end_date: "2027-03-31"
+    end_date_confirmed: 1
+  - merchant: "Tropical Life"
+    title: "35% Savings at on double & triple rooms bookings on half board & full board basis stays at Tropical Life Dambulla. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "35% OFF"
+    category: "travel"
+    discount_percentage: 35.0
+    card_type: "credit"
+    end_date: "2027-05-31"
+    end_date_confirmed: 1
+  - merchant: "Sudu Araliya Polonnaruwa"
+    title: "35% Savings on double & triple room bookings on half board & full board basis stays at Sudu Araliya Polonnaruwa. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "35% OFF"
+    category: "travel"
+    discount_percentage: 35.0
+    card_type: "credit"
+    end_date: "2027-03-31"
+    end_date_confirmed: 1
   - merchant: "SWISS"
     title: "Up to 35% Savings on stays & dining at Swiss Belhotel International - Taiwan. Offer valid on DFCC Visa Infinite Credit Cards and Standard Chartered Visa Infinite Credit Cards now serviced by DFCC Bank."
     value: "35% OFF"
@@ -70,13 +94,29 @@ offers:
     card_type: "credit"
     end_date: "2027-02-28"
     end_date_confirmed: 1
-  - merchant: "Amante"
-    title: "25% Savings for bills above Rs. 15,000/- at Amante. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
-    value: "25% OFF"
-    category: "shopping"
-    discount_percentage: 25.0
+  - merchant: "Araliya Green City Nuwara Eliya"
+    title: "30% Savings on double & triple room bookings on half board & full board basis stays at Araliya Green City. Offer valid on DFCC Credit Cards & Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "30% OFF"
+    category: "travel"
+    discount_percentage: 30.0
     card_type: "credit"
-    end_date: "2027-01-31"
+    end_date: "2027-03-31"
+    end_date_confirmed: 1
+  - merchant: "Araliya Green Hills Nuwara Eliya"
+    title: "30% Savings on double & triple room bookings on half board & full board basis stays at Araliya Green Hills. Offer valid on DFCC Credit Cards & Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "30% OFF"
+    category: "travel"
+    discount_percentage: 30.0
+    card_type: "credit"
+    end_date: "2027-03-31"
+    end_date_confirmed: 1
+  - merchant: "Araliya Red Nuwara Eliya"
+    title: "30% Savings on double & triple room bookings on half board & full board basis stays at Araliya Red. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
+    value: "30% OFF"
+    category: "travel"
+    discount_percentage: 30.0
+    card_type: "credit"
+    end_date: "2027-03-31"
     end_date_confirmed: 1
   - merchant: "Flamingo House"
     title: "25% Savings on Total Bill at The Love Bar Flamingo House. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank."
@@ -86,6 +126,14 @@ offers:
     card_type: "credit"
     end_date: "2027-02-28"
     end_date_confirmed: 1
+  - merchant: "Amante"
+    title: "25% Savings for bills above Rs. 15,000/- at Amante. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
+    value: "25% OFF"
+    category: "shopping"
+    discount_percentage: 25.0
+    card_type: "credit"
+    end_date: "2027-01-31"
+    end_date_confirmed: 1
   - merchant: "1.O.A.K"
     title: "25% Savings on Evening Wear at 1.0.A.K. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
     value: "25% OFF"
@@ -94,69 +142,21 @@ offers:
     card_type: "credit"
     end_date: "2027-02-28"
     end_date_confirmed: 1
-  - merchant: "RadissonHotelColombo"
-    title: "20% Savings on flexible room rates at Radisson Hotel Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
+  - merchant: "RadissonHotelKandy"
+    title: "20% Savings on flexible room rates at Radisson Hotel Kandy. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
     value: "20% OFF"
     category: "travel"
     discount_percentage: 20.0
     card_type: "credit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "AM"
-    title: "20% Savings on beverages at A & M Cupcake. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
-    value: "20% OFF"
-    category: "dining"
-    discount_percentage: 20.0
-    card_type: "credit"
-    end_date: "2027-01-31"
-    end_date_confirmed: 1
-  - merchant: "Celcius Bedding"
-    title: "20% Savings on the total bill above Rs.10,000/- at Celcius Bedding. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions"
+  - merchant: "Shangri La colombo"
+    title: "20% Savings on the lunch and dinner buffet at Central Restaurant, Shangri-La Colombo. Offer valid on DFCC Visa Signature, Visa Infinite Credit Cards and Standard Chartered Visa Infinite Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions"
     value: "20% OFF"
     category: "other"
-    discount_percentage: 20.0
-    card_type: "credit"
-    end_date: "2027-01-31"
-    end_date_confirmed: 1
-  - merchant: "MenyaHanabi"
-    title: "20% Savings on total bill at Menya Hanabi - Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
-    value: "20% OFF"
-    category: "dining"
-    discount_percentage: 20.0
-    card_type: "credit"
-    end_date: "2027-01-31"
-    end_date_confirmed: 1
-  - merchant: "OasisLounge"
-    title: "20% Savings on food and beverage at Oasis Lounge, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
-    value: "20% OFF"
-    category: "dining"
-    discount_percentage: 20.0
-    card_type: "credit"
-    end_date: "2027-01-31"
-    end_date_confirmed: 1
-  - merchant: "Lago Italian Bistro"
-    title: "20% Savings at Lago Italian Bistro on total bill above LKR 15,000. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
-    value: "20% OFF"
-    category: "dining"
     discount_percentage: 20.0
     card_type: "credit"
     end_date: "2027-05-31"
-    end_date_confirmed: 1
-  - merchant: "Celcius Luxury Bedding"
-    title: "20% Savings for bills above Rs. 10,000/- at Celcius Luxury Bedding. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
-    value: "20% OFF"
-    category: "shopping"
-    discount_percentage: 20.0
-    card_type: "credit"
-    end_date: "2027-01-31"
-    end_date_confirmed: 1
-  - merchant: "Sky Suites Airport Lounge"
-    title: "Enjoy 20% OFF Sky Suite Airport Lounge access at Sky Suites Airport Lounge at KLIA & KLIA 2. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."
-    value: "20% OFF"
-    category: "other"
-    discount_percentage: 20.0
-    card_type: "credit"
-    end_date: "2027-03-30"
     end_date_confirmed: 1
   - merchant: "Stripes and Checks"
     title: "20% Savings on the total bill for a maximum discount of Rs. 5,000/- at Strips & Checks. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank."

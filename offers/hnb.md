@@ -3,8 +3,8 @@ layout: bank-offers
 title: "HNB Card Offers Today"
 description: "Every active HNB card offer today, ranked by saving. Updated automatically — see which one to use before you pay."
 bank_name: "HNB"
-updated: "2027-01-01"
-active_count: 408
+updated: "2027-01-02"
+active_count: 586
 offers:
   - merchant: "The Blue Water Hotel & Spa, Wadduwa - Seven Seas Restaurant"
     title: "Up to 50% off on dine-in for up to 10 pax basis at Seven Seas Restaurant"
@@ -13,6 +13,22 @@ offers:
     discount_percentage: 50.0
     card_type: "credit"
     end_date: "2027-01-31"
+    end_date_confirmed: 1
+  - merchant: "U & H Wheel Service (Pvt) Ltd"
+    title: "Up to 50% off on selected items and services at U & H Wheel Service"
+    value: "50% OFF"
+    category: "other"
+    discount_percentage: 50.0
+    card_type: "debit"
+    end_date: "2027-04-30"
+    end_date_confirmed: 1
+  - merchant: "Heritage grand eco resort"
+    title: "Up to 40% off on room only basis at Heritage grand eco resort Galgamuwa"
+    value: "40% OFF"
+    category: "travel"
+    discount_percentage: 40.0
+    card_type: "credit/debit"
+    end_date: "2027-04-30"
     end_date_confirmed: 1
   - merchant: "Royal Beach Hotel Hikkaduwa"
     title: "Up to 40% off on BB, FB and HB basis at Royal Beach Hotel Hikkaduwa"
@@ -54,14 +70,6 @@ offers:
     card_type: "credit/debit"
     end_date: "2027-04-30"
     end_date_confirmed: 1
-  - merchant: "Heritage grand eco resort"
-    title: "Up to 40% off on room only basis at Heritage grand eco resort Galgamuwa"
-    value: "40% OFF"
-    category: "travel"
-    discount_percentage: 40.0
-    card_type: "credit/debit"
-    end_date: "2027-04-30"
-    end_date_confirmed: 1
   - merchant: "Amaya Hills, Kandy"
     title: "Up to 38% off on HB & FB basis at Amaya Hills, Kandy"
     value: "38% OFF"
@@ -77,6 +85,14 @@ offers:
     discount_percentage: 38.0
     card_type: "credit"
     end_date: "2027-01-31"
+    end_date_confirmed: 1
+  - merchant: "Sigiriya King's resort"
+    title: "Up to 35% off on BB, HB and FB basis at Sigiriya King's resort"
+    value: "35% OFF"
+    category: "travel"
+    discount_percentage: 35.0
+    card_type: "credit"
+    end_date: "2027-03-31"
     end_date_confirmed: 1
   - merchant: "DHL"
     title: "35% off on Shipment charges for Export packages/documents at DHL Retail Outlets (Walk-in customers only)"
@@ -110,14 +126,6 @@ offers:
     card_type: "credit/debit"
     end_date: "2027-01-31"
     end_date_confirmed: 1
-  - merchant: "Sigiriya King's resort"
-    title: "Up to 35% off on BB, HB and FB basis at Sigiriya King's resort"
-    value: "35% OFF"
-    category: "travel"
-    discount_percentage: 35.0
-    card_type: "credit"
-    end_date: "2027-03-31"
-    end_date_confirmed: 1
   - merchant: "Amaya Lake, Dambulla"
     title: "Up to 32% off on HB & FB basis at Amaya Lake, Dambulla"
     value: "32% OFF"
@@ -134,12 +142,12 @@ offers:
     card_type: "credit"
     end_date: "2027-01-10"
     end_date_confirmed: 1
-  - merchant: "Araliya Green Hills"
-    title: "Up to 30% off on BB, HB and FB basis at Araliya Green Hills"
+  - merchant: "Grand Udawalawe Safari Resort"
+    title: "Up to 30% off on FB basis at Grand Udawalawe Safari Resort"
     value: "30% OFF"
     category: "travel"
     discount_percentage: 30.0
-    card_type: "credit"
+    card_type: "credit/debit"
     end_date: "2027-03-31"
     end_date_confirmed: 1
   - merchant: "Hotel Adaar Trincomalee"
@@ -157,13 +165,5 @@ offers:
     discount_percentage: 30.0
     card_type: "credit/debit"
     end_date: "2027-03-30"
-    end_date_confirmed: 1
-  - merchant: "Araliya Green City"
-    title: "Up to 30% off on BB, HB and FB basis at Araliya Green City"
-    value: "30% OFF"
-    category: "travel"
-    discount_percentage: 30.0
-    card_type: "credit"
-    end_date: "2027-03-31"
     end_date_confirmed: 1
 ---
